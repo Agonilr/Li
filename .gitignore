@@ -1,0 +1,15 @@
+# 系统 / 资源管理器
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# 编辑器
+.vscode/
+.idea/
+*.iml
+*.swp
+*~
+
+# 日志 / 临时文件
+*.log
+node_modules/
